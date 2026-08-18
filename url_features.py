@@ -11,6 +11,7 @@ def extract_url_features(url_string):
         return np.zeros(15)
 
     urls = url_string.split()
+    
     if len(urls) == 0:
         return np.zeros(15)
 
